@@ -1,0 +1,9 @@
+# dependencies & build output
+node_modules/
+figma-plugin/node_modules/
+figma-plugin/dist/
+figma-plugin/preview-api-cache/
+
+# OS noise
+.DS_Store
+*.log

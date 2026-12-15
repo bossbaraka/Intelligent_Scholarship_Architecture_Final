@@ -1,0 +1,60 @@
+ds-foundations	Design System — Foundations — colours, typography, spacing	1440xundefined	00
+ds-components-1	Design System — Core components — actions & inputs	1440xundefined	00
+ds-components-2	Design System — Patterns — navigation, data & feedback	1440xundefined	00
+pub-home	الصفحة الرئيسية — Homepage (1440)	1440xundefined	01
+auth-login	تسجيل الدخول — Login	1440xundefined	02
+auth-login-error	تسجيل الدخول — بيانات غير صحيحة (Error state)	1440xundefined	02
+auth-register	إنشاء حساب — Registration	1440xundefined	02
+auth-recover	استعادة كلمة المرور — Password recovery	1440xundefined	02
+auth-recover-sent	إرسال رابط الاستعادة — Confirmation	1440xundefined	02
+auth-verify-email	تأكيد البريد الإلكتروني — Email verification	1440xundefined	02
+onb-01	Onboarding — التسجيل أونلاين — الخطوة 1: المعلومات الشخصية	1440xundefined	02
+onb-02	Onboarding — الخطوة 2: الخلفية الأكاديمية	1440xundefined	02
+onb-03	Onboarding — الخطوة 3: الجامعة والتخصص	1440xundefined	02
+onb-04	Onboarding — الخطوة 4: المعدل والساعات المعتمدة	1440xundefined	02
+onb-05	Onboarding — الخطوة 5: إتقان اللغات	1440xundefined	02
+onb-06	Onboarding — الخطوة 6: المهارات والكفاءات	1440xundefined	02
+onb-07	Onboarding — الخطوة 7: الدول المفضلة	1440xundefined	02
+onb-08	Onboarding — الخطوة 8: المستويات الدراسية	1440xundefined	02
+onb-09	Onboarding — الخطوة 9: تفضيلات التمويل	1440xundefined	02
+onb-10	Onboarding — الخطوة 10: الاهتمامات الأكاديمية	1440xundefined	02
+stu-dashboard	لوحة الطالب — Student Dashboard	1440xundefined	04
+stu-explorer	استكشاف المنح — Scholarship Explorer	1440xundefined	02
+stu-recommendations	التوصيات المخصصة — AI Recommendations	1440xundefined	02
+stu-saved	المنح المحفوظة — Saved Scholarships	1440xundefined	02
+stu-profile	الملف الأكاديمي — Student Profile	1440xundefined	02
+det-public	تفاصيل المنحة — Scholarship Details (Public, 1440)	1440xundefined	03
+det-student	تفاصيل المنحة — Scholarship Details (Signed-in student)	1440xundefined	03
+adm-overview	نظرة عامة — Platform Overview	1440xundefined	05
+adm-scholarships	إدارة المنح — Scholarship Management (table)	1440xundefined	05
+adm-add-scholarship	إضافة منحة جديدة — Add New Scholarship	1440xundefined	05
+adm-verify	التحقق من منحة — Verify Scholarship	1440xundefined	05
+adm-sources	إدارة المصادر — Source Management	1440xundefined	05
+adm-students	إدارة الطلاب — Student Management	1440xundefined	05
+adm-recommendations	مراقبة التوصيات — Recommendation Monitoring	1440xundefined	05
+adm-notifications	إدارة الإشعارات — Notifications Management	1440xundefined	05
+adm-activity	سجل النشاط — Activity Log	1440xundefined	05
+rsp-board	نقاط التوقف وقواعد التصميم المتجاوب — Breakpoints & rules	1440xundefined	06
+rsp-1280-home	1280 — Laptop · Public Homepage	1280xundefined	06
+rsp-1280-dashboard	1280 — Laptop · Student Dashboard	1280xundefined	06
+rsp-768-home	768 — Tablet · Public Homepage	768xundefined	06
+rsp-768-explorer	768 — Tablet · Scholarship Explorer	768xundefined	06
+rsp-768-admin	768 — Tablet · Admin Scholarship Management (cards)	768xundefined	06
+rsp-390-home	390 — Mobile · Public Homepage	390xundefined	06
+rsp-390-explorer	390 — Mobile · Scholarship Explorer	390xundefined	06
+rsp-390-details	390 — Mobile · Scholarship Details	390xundefined	06
+rsp-390-dashboard	390 — Mobile · Student Dashboard	390xundefined	06
+rsp-390-onboarding	390 — Mobile · Onboarding Step	390xundefined	06
+p-map	خريطة النماذج التفاعلية — Prototype Map	1440xundefined	07
+p-home	P / Homepage	1440xundefined	07
+p-explorer	P / Explorer	1440xundefined	07
+p-details	P / Details	1440xundefined	07
+p-login	P / Login	1440xundefined	07
+p-register	P / Register	1440xundefined	07
+p-onboarding	P / Onboarding	1440xundefined	07
+p-dashboard	P / Dashboard	1440xundefined	07
+p-recommendations	P / Recommendations	1440xundefined	07
+p-admin	P / Admin Verify	1440xundefined	07
+p-m-home	P / Mobile Home (390)	390xundefined	07
+p-m-explorer	P / Mobile Explorer (390)	390xundefined	07
+p-m-details	P / Mobile Details (390)	390xundefined	07
